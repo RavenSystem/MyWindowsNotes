@@ -104,6 +104,7 @@ irm "https://christitus.com/win" | iex
     - System Tray Notifications & Calendar - Disable.
     - Tedero - Disable.
     - Windows AI - Disable.
+    - Windows Search Indexing - Disable.
   - "Run Tweaks" abajo.
 - Esperar a que indique "Tweaks finished".
 - Reiniciar el equipo.
