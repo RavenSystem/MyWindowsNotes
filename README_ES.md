@@ -55,7 +55,7 @@ ipconfig /release
 (Fuente: [https://github.com/Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat))
 - Abrir un Terminal como Administrador (Botón derecho sobre su icono y Ejecutar como administrador) y ejecutar:
 ```shell
-& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -CLI -RunDefaults -RemoveCommApps -RemoveW11Outlook -RemoveGamingApps -DisableGameBarIntegration -DisableFastStartup -DisableDVR -DisableLockscreenTips -DisableStartRecommended -DisableStartPhoneLink -DisableStoreSearchSuggestions -DisableBing -DisableStorageSense -HideHome -HideGallery -DisableBraveBloat -RevertContextMenu -ShowHiddenFolders -HideTaskview -TaskbarAlignLeft -ClearStartAllUsers
+& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -CLI -RunDefaults -RemoveCommApps -RemoveW11Outlook -RemoveGamingApps -DisableGameBarIntegration -DisableFastStartup -DisableDVR -DisableLockscreenTips -DisableStartRecommended -DisableStartPhoneLink -DisableStoreSearchSuggestions -DisableBing -DisableStorageSense -HideHome -HideGallery -DisableRecall -DisableBraveBloat -RevertContextMenu -ShowHiddenFolders -HideTaskview -TaskbarAlignLeft -ClearStartAllUsers
 ```
 - Después, ejecutar:
 ```shell
